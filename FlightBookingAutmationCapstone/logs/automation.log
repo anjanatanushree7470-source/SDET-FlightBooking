@@ -1,0 +1,24 @@
+2026-03-10 17:23:20 INFO  tests.FlightBookingTest - Starting Flight Booking Test
+2026-03-10 17:23:20 INFO  tests.FlightBookingTest - Selecting departure city: Boston
+2026-03-10 17:23:20 INFO  tests.FlightBookingTest - Selecting destination city: London
+2026-03-10 17:23:20 INFO  tests.FlightBookingTest - Clicking Find Flights
+2026-03-10 17:23:22 INFO  tests.FlightBookingTest - Entering passenger details
+2026-03-10 17:23:22 INFO  tests.FlightBookingTest - Entering payment details
+2026-03-10 17:23:22 INFO  tests.FlightBookingTest - Clicking Purchase Flight
+2026-03-10 17:23:23 INFO  tests.FlightBookingTest - Confirmation Message: Thank you for your purchase today!
+2026-03-10 17:23:26 INFO  tests.FlightBookingTest - Starting Flight Booking Test
+2026-03-10 17:23:26 INFO  tests.FlightBookingTest - Selecting departure city: Paris
+2026-03-10 17:23:26 INFO  tests.FlightBookingTest - Selecting destination city: Rome
+2026-03-10 17:23:26 INFO  tests.FlightBookingTest - Clicking Find Flights
+2026-03-10 17:23:27 INFO  tests.FlightBookingTest - Entering passenger details
+2026-03-10 17:23:27 INFO  tests.FlightBookingTest - Entering payment details
+2026-03-10 17:23:27 INFO  tests.FlightBookingTest - Clicking Purchase Flight
+2026-03-10 17:23:28 INFO  tests.FlightBookingTest - Confirmation Message: Thank you for your purchase today!
+2026-03-10 17:23:31 INFO  tests.FlightBookingTest - Starting Flight Booking Test
+2026-03-10 17:23:31 INFO  tests.FlightBookingTest - Selecting departure city: Mexico City
+2026-03-10 17:23:31 INFO  tests.FlightBookingTest - Selecting destination city: New York
+2026-03-10 17:23:31 INFO  tests.FlightBookingTest - Clicking Find Flights
+2026-03-10 17:23:32 INFO  tests.FlightBookingTest - Entering passenger details
+2026-03-10 17:23:32 INFO  tests.FlightBookingTest - Entering payment details
+2026-03-10 17:23:32 INFO  tests.FlightBookingTest - Clicking Purchase Flight
+2026-03-10 17:23:33 INFO  tests.FlightBookingTest - Confirmation Message: Thank you for your purchase today!
